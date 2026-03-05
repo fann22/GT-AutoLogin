@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en" style="background-color:rgba(0,0,0,0);width:100%;height:100%">
+<head>
+<meta charset="utf-8">
+<title>Growtopia Player Support</title>
+</head>
+<body>
+<form method="POST" id="f" action="/player/growid/login/validate" accept-charset="UTF-8" autocomplete="off">
+<input name="_token" type="hidden" value="TOKEN_PLACEHOLDER">
+<input name="growId" type="hidden" value="GROWID_PLACEHOLDER">
+<input name="password" type="hidden" value="PASSWORD_PLACEHOLDER">
+</form>
+<script src="https://s3.eu-west-1.amazonaws.com/cdn.growtopiagame.com/website/resources/assets/js/jquery-3.7.1.min.js"></script>
+<script>setTimeout(function(){document.getElementById('f').submit()},0);</script>
+</body>
+</html>
